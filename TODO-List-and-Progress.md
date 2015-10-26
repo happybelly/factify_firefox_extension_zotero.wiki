@@ -4,7 +4,9 @@
 
 * automate the fact extraction -- done on 10/12/2015
 
-* pack and test
+* pack and test -- done one 10/26/2015
+
+    * fixed the problem of path environment by assuming RuleMatcher.json is in the same folder as rule files. When looking for rule files in java code (693f8cb), look for the parent folder path of RuleMatcher.json + rule file path recorded in RuleMatcher.json
 
 * Potential problems observed:  
     * fact files are named by file name. Conflict when two pdfs have the same name

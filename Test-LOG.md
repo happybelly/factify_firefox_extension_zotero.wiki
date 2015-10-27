@@ -3,7 +3,12 @@
 By Lucas on Oct. 27, 2015
 
 #### Test1  
-Purpose: 
+Test Purpose: Installation of Zotero-fact-extractor
+
+Test steps 
+***
+`Step 1
+
 
 
 #### Test2  

@@ -3,13 +3,18 @@
 By Lucas on Oct. 27, 2015
 
 #### Test1  
-Test Purpose: Installation of Zotero-fact-extractor
+Test Purpose
+***
+Installation of Zotero-fact-extractor
 
 Test steps 
 ***
-`Step 1
+Step 1: Create a Firefox profile. Enter firefox.exe -p into the Run Command and create a profile folder.
+(profile folder can be found in C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles)
 
+Step 2: Drag 1.	Drag zotero-factextractor.xpi to firefox to see if Zotero is successfully installed. If so, then a folder named Zotero (referred to as Zotero data folder) will be created under your profile folder.
 
+Step 3: Copy testBatch4.jar and Rule_INPUT into Zotero data folder. 
 
 #### Test2  
 

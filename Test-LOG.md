@@ -27,15 +27,27 @@ By Lucas on Oct. 27, 2015
 
 * Step 2: Check if the pdf is in Zotero-factextractor(on browser) and if there is new file named test.pdf_facts.json is created in Zotero data folder/output.
 
-**Test results**: 
+**Test results**: PDF is found in zotero-factextractor and the .json file is created in the output folder.
 
 #### Test B: (Test right-click fact extraction function)
 
-**Test results**:
+**Test Steps**:
+* Step 1: Delete test.pdf_facts.json from last test. Right click test.pdf in Zotero-factextractor , choose “Extract facts”.
+
+* Step 2: Check if a new file named test2.pdf_facts.json is created in Zotero data folder/output.
+
+**Test results**: Facts were successfully extracted and facts.json file is created in output folder.
 
 #### Test C: (Test right-click batch fact extraction function)
 
-**Test results**:
+**Test Steps**:
+* Step 1: Delete test.pdf_facts.json from last test. Drag multiple PDF files into Zotero-factextractor.
+
+* Step 2: Select all the files in Zotero-factextractor and right click to select "Extract Facts".
+
+* Step 3: Check if the respective facts.json file is created for each PDF.
+
+**Test results**: All facts.json is created for each PDF.
 
 
 ## Test3

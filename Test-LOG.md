@@ -27,7 +27,7 @@ By Lucas on Oct. 27, 2015
 
 * Step 2: Check if the pdf is in Zotero-factextractor(on browser) and if there is new file named test.pdf_facts.json is created in Zotero data folder/output.
 
-**Test results**: PDF is found in zotero-factextractor and the .json file is created in the output folder.
+**Test results**: PDF is found in zotero-factextractor and the .json file is created in the Output folder.
 
 #### Test B: (Test right-click fact extraction function)
 
@@ -45,9 +45,20 @@ By Lucas on Oct. 27, 2015
 
 * Step 2: Select all the files in Zotero-factextractor and right click to select "Extract Facts".
 
-* Step 3: Check if the respective facts.json file is created for each PDF.
+* Step 3: Check if the respective facts.json file is created for each PDF in the Output folder.
 
 **Test results**: All facts.json is created for each PDF.
 
+#### Test D: (Test save-as fact extraction function)
+
+**Test Steps**:
+* Step 1: Open a pdf in firefox, then click “save to Zotero as web page (with snapshot)”. 
+
+* Step 2: Check if a pdf is saved into Zotero-factextractor and check if a facts.json file is created for the pdf in the Output folder. 
+
+* Step 3: Repeat Step 1 and 2. Instead of saving with snapshot, test “save to Zotero as web page (without snapshot)”
+
+**Test Results**: PDF is saved when clicked “save to Zotero as web page (with snapshot)” but no facts.json file is created.  
+No PDF file is saved in the storage folder in Zotero folder but appears in the Zotero browser when clicked “save to Zotero as web page (without snapshot)”. No facts.json file is created too.
 
 ## Test3

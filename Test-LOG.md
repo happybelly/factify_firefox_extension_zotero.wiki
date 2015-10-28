@@ -19,7 +19,7 @@ Test results: Successful installation.
 #### Test2  
 Test purpose: Testing Zotero-Fact-Extractor on profile
 
-*Test A: (Testing drag-and-drop fact extraction function)
+``Test A: (Testing drag-and-drop fact extraction function)
 
 Test results:
 

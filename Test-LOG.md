@@ -62,3 +62,24 @@ By Lucas on Oct. 27, 2015
 No PDF file is saved in the storage folder in Zotero folder but appears in the Zotero browser when clicked “save to Zotero as web page (without snapshot)”. No facts.json file is created too.
 
 ## Test3
+**Test Purpose**: Test conflicts between Zotero and Zotero-factextractor.
+
+#### Test A
+
+**Test Steps**:
+* Step 1: Create a new firefox profile and install Zotero.
+
+* Step 2: Drag Zotero-factextractor to the firefox (copy testBatch4.jar and Rule_INPUT into the Zotero folder) to see if Zotero-factextractor works.
+
+**Test Results**: Zetero-factextractor is still functional and working properly.
+
+#### Test B
+
+**Test Steps**:
+* Step 1: Create a new firefox profile and install Zotero.
+
+* Step 2: Delete Zotero (from firefox->AddOns->Extensions->Zotero Remove)
+
+* Step 3: Drag Zotero-factextractor to the firefox (copy testBatch4.jar and Rule_INPUT into the Zotero folder) to see if Zotero-factextractor works
+
+**Test Results**: Zetero-factextractor is still functional and working properly.

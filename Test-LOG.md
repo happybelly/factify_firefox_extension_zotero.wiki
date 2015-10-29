@@ -86,7 +86,7 @@ No PDF file is saved in the storage folder in Zotero folder but appears in the Z
 
 ## Test4
 
-**Test purpose**: Test for any false positive. (facts.json when adding different file format)
+**Test purpose**: Test for any false positive. (facts.json created when adding different file format)
 
 **Test Steps**:
 * Step 1: Create a new firefox profile and install Zotero-factextractor and copy testBatch4.jar and Rule_INPUT into the Zotero folder.

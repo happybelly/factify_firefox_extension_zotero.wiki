@@ -95,4 +95,10 @@ No PDF file is saved in the storage folder in Zotero folder but appears in the Z
 
 * Step 3: Check if there is any facts.json file in the Zotero output folder for the respective file format. 
 
-**Test Results**: There is no facts.json file created for .txt format.
+**Test Results**: There is no facts.json file created for .txt format, .html format.
+
+#### Abnormalities
+
+**Purpose**: This section are for pdf files that are tested and facts.json do not appear in the Zotero Output folder.
+
+**File names**:  

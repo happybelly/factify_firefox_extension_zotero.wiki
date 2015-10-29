@@ -101,4 +101,7 @@ No PDF file is saved in the storage folder in Zotero folder but appears in the Z
 
 **Purpose**: This section are for pdf files that are tested and facts.json do not appear in the Zotero Output folder.
 
-**File names**:  
+**File names**:
+* 2a8v96.pdf: _standard, _standard_rawtext and _new_paragraphs appeared in debug but facts.json file did not appear in the output folder.
+
+* c-1-introduction-to-programming-and-the-c-language.pdf:  _standard, _standard_rawtext and _new_paragraphs appeared in debug but facts.json file did not appear in the output folder.

@@ -71,7 +71,7 @@ No PDF file is saved in the storage folder in Zotero folder but appears in the Z
 
 * Step 2: Drag Zotero-factextractor to the firefox (copy testBatch4.jar and Rule_INPUT into the Zotero folder) to see if Zotero-factextractor works.
 
-**Test Results**: Zetero-factextractor is still functional and working properly.
+**Test Results**: Zotero-factextractor is still functional and working properly.
 
 #### Test B
 
@@ -82,4 +82,17 @@ No PDF file is saved in the storage folder in Zotero folder but appears in the Z
 
 * Step 3: Drag Zotero-factextractor to the firefox (copy testBatch4.jar and Rule_INPUT into the Zotero folder) to see if Zotero-factextractor works
 
-**Test Results**: Zetero-factextractor is still functional and working properly.
+**Test Results**: Zotero-factextractor is still functional and working properly.
+
+## Test4
+
+**Test purpose**: Test for any false positive. (facts.json when adding different file format)
+
+**Test Steps**:
+* Step 1: Create a new firefox profile and install Zotero-factextractor and copy testBatch4.jar and Rule_INPUT into the Zotero folder.
+
+* Step 2: Drag in different files with different file format. For example, a .txt file.
+
+* Step 3: Check if there is any facts.json file in the Zotero output folder for the respective file format. 
+
+**Test Results**: 

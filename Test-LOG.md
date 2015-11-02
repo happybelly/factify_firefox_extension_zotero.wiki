@@ -119,4 +119,4 @@ The above two files are too large with >100 pages, and overflow the memory.
 **Test Steps**:
 * Step 1: Open Command Prompt. Copy testBatch4.jar and Rule_INPUT into another folder.
 
-* Step 2: On cmd, open directories (cd Path) to the folder. Then run, java -jar testBatch4.jar filename output Rule_INPUT/RuleMatcher.json debug
+* Step 2: On cmd, open directories (cd Path) to the folder. Then run, java -jar testBatch4.jar filename output Rule_INPUT/RuleMatcher.json debug/debug

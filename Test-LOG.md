@@ -110,3 +110,13 @@ _standard, _standard_rawtext and _new_paragraphs appeared in debug but facts.jso
 
 **Causes of Abnormalities (checked by huangxc)**  
 The above two files are too large with >100 pages, and overflow the memory.
+
+
+## Test5
+
+**Test Purpose**: Debugging the pdf files that do not have .facts.json appear in the output file.
+
+**Test Steps**:
+* Step 1: Open Command Prompt. Copy testBatch4.jar and Rule_INPUT into another folder.
+
+* Step 2: On cmd, open directories (cd Path) to the folder. Then run, java -jar testBatch4.jar filename output Rule_INPUT/RuleMatcher.json debug

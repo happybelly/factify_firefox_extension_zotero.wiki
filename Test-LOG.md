@@ -108,5 +108,5 @@ _standard, _standard_rawtext and _new_paragraphs appeared in debug but facts.jso
 * c-1-introduction-to-programming-and-the-c-language.pdf:  
 _standard, _standard_rawtext and _new_paragraphs appeared in debug but facts.json file did not appear in the output folder.
 
-**Causes of Abnormalities (checked by huangxc)*** 
+**Causes of Abnormalities (checked by huangxc)**  
 The above two files are too large with >100 pages, and overflow the memory.

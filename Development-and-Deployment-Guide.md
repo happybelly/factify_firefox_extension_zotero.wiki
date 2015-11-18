@@ -27,6 +27,8 @@ From https://www.zotero.org/support/dev/source_code
 
 ### Deployment Guide (server side) #######
 
+The server side is written in GO, to listen on port 3333 to receive facts files uploaded from Zotero. The httprequest sent from Zotero is "http://serverip:8080/upload?uri=filename&id=username". NginX will redirect the request from 8080 to 3333 (configuration is in /etc/nginx/sites-available/default)
+
 1. source code is in ``https://github.com/happybelly/facts-server``
 
 2. build: ``go build``

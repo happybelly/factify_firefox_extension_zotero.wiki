@@ -1,5 +1,5 @@
 ### Development Guide
-#### Configuration (assuming windows 7) ####
+#### Configuration of zotero-factextractor (assuming windows 7) ####
 
 From https://www.zotero.org/support/dev/source_code
 
@@ -17,7 +17,7 @@ From https://www.zotero.org/support/dev/source_code
 
 1. Copy factExtractor.jar and Rule_INPUT folder to ``zotero data folder``. NOTE: keep the name of factExtractor.jar and Rule_INPUT folder as it is
 
-### Deployment Guide ###
+### Deployment Guide (zotero-factextractor) #######
 
 1. Zip the content of ``zotero source code folder`` (not including the folder) to zotero.zip and rename the file extension to ``.xpi`` .
 
@@ -25,3 +25,10 @@ From https://www.zotero.org/support/dev/source_code
 
 3. Copy factExtractor.jar and Rule_INPUT folder to ``zotero data folder``. NOTE: keep the name of factExtractor.jar and Rule_INPUT folder as it is  
 
+### Deployment Guide (server side) #######
+
+1. source code is in ``https://github.com/happybelly/facts-server``
+
+2. build: ``go build``
+
+3. run the application

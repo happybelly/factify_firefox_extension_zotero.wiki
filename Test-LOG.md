@@ -120,3 +120,19 @@ The above two files are too large with >100 pages, and overflow the memory.
 * Step 1: Open Command Prompt. Copy testBatch4.jar and Rule_INPUT into another folder.
 
 * Step 2: On cmd, open directories (cd Path) to the folder. Then run, java -jar testBatch4.jar filename output Rule_INPUT/RuleMatcher.json debug/debug
+
+
+## Test6
+
+**Test Purpose**: Repeat Test2 on new Zotero extension. (Module extraction and module sending)
+
+**Test Steps**:
+* Step 1: Download the new Zotero API. (zotero-factextractor-f5da8d4) and copy testBatch4.jar and Rule_INPUT into Zotero data folder.
+
+* Step 2: In Zotero on broswer. Go to Setting->preference->Advanced->General->Debug Output Logging -> Enable. 
+
+* Step 3: Perform test 2 and Observe the Debug Output Logging and the server if the files have been extracted and sent to the server.
+
+**Test Results**: Results are similar to test 2 with the batch fact extraction function working too and the extracted facts are sent to the server accordingly. 
+
+

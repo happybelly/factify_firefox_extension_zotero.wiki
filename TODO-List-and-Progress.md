@@ -16,8 +16,7 @@
 
 -- first round done one 10/26/2015 zotero-factextractor ([4ceedd](https://github.com/happybelly/zotero-factextractor/commit/4ceedd97039431b92225353ab6520365118aaa6a)); fact extractor ([7d5bed](https://github.com/happybelly/fact-extractor-multiple-java-projects/commit/7d5bedfbf7a76b47bdd9701b536336e533b5726d)))
 
-
-    * fixed the problem of path environment by assuming RuleMatcher.json is in the same folder as rule files. When looking for rule files in java code ([693f8cb](https://github.com/happybelly/fact-extractor-multiple-java-projects/commit/693f8cbc52099c891574ee6fbe7b0b458489201f)), look for the parent folder path of RuleMatcher.json + rule file path recorded in RuleMatcher.json
+* fixed the problem of path environment by assuming RuleMatcher.json is in the same folder as rule files. When looking for rule files in java code ([693f8cb](https://github.com/happybelly/fact-extractor-multiple-java-projects/commit/693f8cbc52099c891574ee6fbe7b0b458489201f)), look for the parent folder path of RuleMatcher.json + rule file path recorded in RuleMatcher.json
 
 * Potential problems observed:  
     * fact files are named by file name. Conflict when two pdfs have the same name -- solved by using MD5

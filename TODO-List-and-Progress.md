@@ -11,7 +11,8 @@
 
 1. download function: success, no internet, internet interruption, not enough disk space, 
 2. login info: success, no input username, wrong password, logout and login, multiple users   
-3. send facts: success, no internet, internet interruption (More: no local fact file; w/o database record;)
+3. send facts: success, no internet, internet interruption (More: no local fact file; w/o database record;)  
+4. jar: different java version; different os, 32 bits vs 64 bits
 
 
 -- first round done one 10/26/2015 zotero-factextractor ([4ceedd](https://github.com/happybelly/zotero-factextractor/commit/4ceedd97039431b92225353ab6520365118aaa6a)); fact extractor ([7d5bed](https://github.com/happybelly/fact-extractor-multiple-java-projects/commit/7d5bedfbf7a76b47bdd9701b536336e533b5726d)))

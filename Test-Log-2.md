@@ -20,7 +20,7 @@ by Lucas on 30 Nov.
 **Test Purpose**: Check for any errors/bugs when trying to extract facts from zotero (All possible scenarios).
 
 #### Scenario 1: 
-Can default user(Anon; No Login) upload a fact file to the database and server respectively.
+Can default user (Anon; No Login) upload a fact file to the database and server respectively.
 
 **Test A**: Drag and Drop Method
 * Step 1: Drag a PDF file to Zotero-factextractor.
@@ -50,6 +50,43 @@ Can default user(Anon; No Login) upload a fact file to the database and server r
 
 
 #### Scenario 2:
-Can User(Login successful) able to extract facts and upload it to the database and server,
+Can User (Login successful) able to extract facts and upload it to the database and server.
 
 **Test Steps**: Repeat Test A to D.
+
+**Results from Test A**: Unsuccessful. Facts not extracted and not uploaded to database nor the server.
+
+**Results from Test B**: Facts extracted and uploaded to server and database with ownership name being the Username of the user.
+
+**Results from Test C**: PDF is saved. Facts extracted and uploaded to server and database.
+
+**Results from Test D**: Facts from PDFs are extracted and uploaded into the database and server. 
+
+Note: Signed-in users can't upload the same file twice. If there is a similar PDF file that has been uploaded before then the current fact file wont be uploaded. 
+
+#### Scenario 3:
+Can User (login failure; logout success) still upload facts to the database and server?
+* Ownership: Anonymous.
+
+**Test Steps**: Repeat Test A to D.
+
+**Results from Test A**: Unsuccessful. Facts not extracted and not uploaded to database nor the server.
+
+**Results from Test B**: Facts extracted and uploaded to server and database.
+
+**Results from Test C**: PDF is saved. Facts extracted and uploaded to server and database.
+
+**Results from Test D**: Facts from PDFs are extracted and uploaded into the database and server. 
+
+#### Scenario 4:
+Fact files exist in the database and server.
+* Ownership: Anonymous
+
+**Test Results**: Facts extracted from the similar PDF will still be uploaded to the server and database with the name of the file ending with _1 in increment.
+
+#### Scenario 5:
+Fact files exist in the database and server.
+* Ownership: User
+
+**Test Results**: Facts will be extracted and will be sent to the database and the server provided the user had not uploaded the same fact file before. If the user has uploaded the same fact file before then the file will not be sent to the database nor the server. 
+

@@ -152,7 +152,7 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 **Test Steps**:
 * Step 1: Drag a non-PDF file (e.g .html file, .txt file and etc) to web browser (PDF viewer in webpage).
 
-* Step 2: Select "Save to Zotero as webpage" and right click the saved PDF file on Zotero browser.
+* Step 2: Select "Save to Zotero as webpage" and right click the saved non-PDF file on Zotero browser.
 
 * Step 3: Check  if the user has uploaded fact file to the database and server.
 

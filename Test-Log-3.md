@@ -1,4 +1,4 @@
-# Test on Zotero-factextractor and factExtractor.jar (ddb3a57) #
+# Test on Zotero-factextractor and factExtractor.jar ([ddb3a57] (https://github.com/happybelly/zotero-factextractor/commit/ddb3a57eb2702bbcb80b2bc02f913f9c6956f1cf)) #
 
 By Lucas on Dec. 16, 2015
 
@@ -19,13 +19,11 @@ By Lucas on Dec. 16, 2015
 
 Note: Only dragging a PDF file to zotero can initiate installation of the factExtractor.jar and other components. Dragging other files will not initiate the installation. Tested with non-PDF files. 
 
-**Note by huangxc: The three operations described [here](https://github.com/happybelly/zotero-factextractor/wiki/Zotero-factExtractor-Installation-and-Functions) will also initiate installation. Please test.**
 
-
-## Test10 
+## Test II 
 **Test Purpose**: Ensure that there are no bugs/errors on the basic functions of Zotero-factextractor. 
 
-#### Test A.3: Drag & Drop Method
+#### Test II.A.1.3: Drag & Drop Method
 **Test Steps**:
 * Step 1: Click "Turn on Fact extractor" to allow drag & drop.
 
@@ -35,11 +33,26 @@ Note: Only dragging a PDF file to zotero can initiate installation of the factEx
 
 *Step 4: Repeat Step 2 but instead of a PDF file, drag non-PDF files (e.g. .html files, .txt files and etc)
 
-**Test results**: Facts are extracted normally and sent to the database and server and PDf file is stored in zotero folder. No Bugs or crashes found. Non-PDF files are not extracted and ignored but stored in zotero folder.
+**Test results**: Facts are extracted normally and sent to the database and server and PDf file is stored in zotero folder. Non-PDF files are not extracted and ignored but stored in zotero folder. No Bugs or crashes found.
 
 #### Test B.3: Right click to extract facts
+**Test Steps**:
+* Step 1: Turn off the "Turn on Fact extractor" and put PDF files into Zotero browser. 
+
+* Step 2: Right click the PDF file and extract facts. Apply this step to Non-PDF files (e.g. .html files, .txt files and etc). 
+
+* Step 3: Check if the user has uploaded a fact file to the database and server. 
+
+**Test Results**: Facts for PDF files are extracted and uploaded to the database and server. The Non-PDF files are not uploaded and ignored. No Bugs or crashes found.
 
 #### Test C.3: Batch files extraction (right click to extract)
+**Test Steps**:
+* Step 1: Turn off the "Turn on Fact extractor" and put PDF files into Zotero browser. 
+
+* Step 2: Do 3 sets of extraction.
+ * Extraction 1: Select multiple PDF files and right click to extract facts.
+ * Extraction 2: Select multiple PDF files and non-PDF files and right click to extract facts.
+ * Extraction 3: 
 
 #### Test D.4: Batch files extraction (drag & drop method)
 

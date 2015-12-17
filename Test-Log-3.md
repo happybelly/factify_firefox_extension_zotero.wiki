@@ -78,7 +78,7 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 
 **Test Results**: Facts for PDF files are extracted and uploaded to the database and server. The Non-PDF files are not uploaded and ignored. No bugs or crashes found.
 
-#### Test II.C.1.3: Batch files extraction (right click to extract)
+#### Test II.C.1.3: Batch files extraction (right click to extract) Scenario 1
 **Test Steps**:
 * Step 1: Turn off the "Turn on Fact extractor" and put PDF files into Zotero browser. 
 
@@ -88,7 +88,7 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 
 **Test Results**: Facts for PDF files are extracted and uploaded to the database and server. No bugs or crashes found.
 
-#### Test II.C.2.3: Batch files extraction (right click to extract)
+#### Test II.C.2.3: Batch files extraction Scenario 2
 **Test Steps**:
 * Step 1: Turn off the "Turn on Fact extractor" and put PDF files into Zotero browser. 
 
@@ -98,7 +98,7 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 
 **Test Results**: Facts for PDF files are extracted and uploaded to the database and server. Non-PDF files are ignored and no extraction of facts occurred. No bugs or crashes found.
 
-#### Test II.C.2.3: Batch files extraction (right click to extract)
+#### Test II.C.3.3: Batch files extraction Scenario 3
 **Test Steps**:
 * Step 1: Turn off the "Turn on Fact extractor" and put PDF files into Zotero browser. 
 
@@ -106,9 +106,54 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 
 * Step 3: Check if the user has uploaded a fact file to the database and server. 
 
-**Test Results**: Facts for PDF files are extracted and uploaded to the database and server. Non-PDF files are ignored and no extraction of facts occurred. No bugs or crashes found.
+**Test Results**: Non-PDF files are ignored and no extraction of facts occurred. No bugs or crashes found. Only PDF files can be extracted.
 
 #### Test II.D.1.4: Batch files extraction (drag & drop method)
-**Test Steps**
+**Test Steps**:
+* Step 1: Turn on the "Turn on Fact extractor". 
 
-#### Test II.E.1.4: Save as Snapshot
+* Step 2: Drag multiple PDF files and place them into the Zotero browser.
+
+* Step 3: Check if the user has uploaded a fact file to the database and server. 
+
+**Test Results**: Facts for PDF files are extracted and uploaded to the database and server. No bugs or crashes found.
+
+#### Test II.D.2.4: Batch files extraction Scenario 2
+**Test Steps**:
+* Step 1: Turn on the "Turn on Fact extractor". 
+
+* Step 2: Drag multiple PDF files, non-PDF files and place them into the Zotero browser.
+
+* Step 3: Check if the user has uploaded fact files to the database and server. 
+
+**Test Results**: Facts for PDF files are extracted and uploaded to the database and server. Non-PDF files are ignored and no extraction of facts occurred. No bugs or crashes found.
+
+#### Test II.D.3.4: Batch files extraction Scenario 3
+**Test Steps**:
+* Step 1: Turn on the "Turn on Fact extractor". 
+
+* Step 2: Drag multiple non-PDF files and place them into the Zotero browser.
+
+* Step 3: Check if the user has uploaded fact files to the database and server. 
+
+**Test Results**: Non-PDF files are ignored and no extraction of facts occurred. No bugs or crashes found.
+
+#### Test II.E.1.4: Save as Snapshot Scenario 1
+**Test Steps**:
+* Step 1: Drag a PDF file to web browser (PDF viewer in webpage).
+
+* Step 2: Select "Save to Zotero as webpage" and right click the saved PDF file on Zotero browser.
+
+* Step 3: Check  if the user has uploaded fact file to the database and server.
+
+**Test Results**: Facts for PDF files are extracted and uploaded to the database and server. No bugs or crashes found.
+
+#### Test II.E.2.4: Save as Snapshot Scenario 2
+**Test Steps**:
+* Step 1: Drag a non-PDF file (e.g .html file, .txt file and etc) to web browser (PDF viewer in webpage).
+
+* Step 2: Select "Save to Zotero as webpage" and right click the saved PDF file on Zotero browser.
+
+* Step 3: Check  if the user has uploaded fact file to the database and server.
+
+**Test Results**: Non-PDF files are ignored and no extraction of facts occurred. No bugs or crashes found.

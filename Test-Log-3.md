@@ -2,7 +2,7 @@
 
 By Lucas on Dec. 16, 2015
 
-## Test9
+## Test I
 **Test Purpose**: Installation of Zotero-factextractor and factExtractor.jar
 
 **Test Steps**:

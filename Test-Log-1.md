@@ -64,7 +64,7 @@ No PDF file is saved in the storage folder in Zotero folder but appears in the Z
 ## Test3
 **Test Purpose**: Test conflicts between Zotero and Zotero-factextractor.
 
-#### Test A.1
+#### Test E.1
 
 **Test Steps**:
 * Step 1: Create a new firefox profile and install Zotero.
@@ -73,7 +73,7 @@ No PDF file is saved in the storage folder in Zotero folder but appears in the Z
 
 **Test Results**: Zotero-factextractor is still functional and working properly.
 
-#### Test B.1
+#### Test F.1
 
 **Test Steps**:
 * Step 1: Create a new firefox profile and install Zotero.

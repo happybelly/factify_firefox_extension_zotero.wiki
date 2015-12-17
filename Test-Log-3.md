@@ -5,6 +5,7 @@ By Lucas on Dec. 16, 2015
 ## Test I
 **Test Purpose**: Installation of Zotero-factextractor and factExtractor.jar
 
+#### Test I.1.1
 **Test Steps**:
 * Step 1: Create a Firefox profile. Enter firefox.exe -p into the Run Command and create a profile folder.
 (profile folder can be found in C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles)
@@ -17,7 +18,31 @@ By Lucas on Dec. 16, 2015
 
 **Test Results**: Successful installation. Zotero able to install the factExtractor.jar, Rule_INPUT and RuleMatcher.json etc. 
 
-Note: Only dragging a PDF file to zotero can initiate installation of the factExtractor.jar and other components. Dragging other files will not initiate the installation. Tested with non-PDF files. 
+#### Test I.2.1
+**Test Steps**:
+* Step 1: Create a Firefox profile. Enter firefox.exe -p into the Run Command and create a profile folder.
+(profile folder can be found in C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles)
+
+* Step 2: Drag **zotero-factextractor_ddb3a57.xpi** to firefox to see if Zotero is successfully installed. If so, then a folder named Zotero (referred to as Zotero data folder) will be created under your profile folder. 
+
+* Step 3: Click "Turn on Fact extractor".
+
+* Step 4: Open a PDF in browser and save as snapshot to initiate the installation.
+
+**Test Results**: Successful installation. Zotero able to install the factExtractor.jar, Rule_INPUT and RuleMatcher.json etc. 
+
+#### Test I.3.1
+**Test Steps**:
+* Step 1: Create a Firefox profile. Enter firefox.exe -p into the Run Command and create a profile folder.
+(profile folder can be found in C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles)
+
+* Step 2: Drag **zotero-factextractor_ddb3a57.xpi** to firefox to see if Zotero is successfully installed. If so, then a folder named Zotero (referred to as Zotero data folder) will be created under your profile folder. 
+
+* Step 3: Drag in a PDF file with "Turn on Fact extractor" being off and right click to extract facts to initiate the installation.
+
+**Test Results**: Successful installation. Zotero able to install the factExtractor.jar, Rule_INPUT and RuleMatcher.json etc. 
+
+Note: Only a PDF file to zotero can initiate installation of the factExtractor.jar and other components. Dragging other files will not initiate the installation. Tested with non-PDF files. 
 
 
 ## Test II 

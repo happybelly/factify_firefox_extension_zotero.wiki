@@ -19,6 +19,8 @@ By Lucas on Dec. 16, 2015
 
 Note: Only dragging a PDF file to zotero can initiate installation of the factExtractor.jar and other components. Dragging other files will not initiate the installation. Tested with non-PDF files. 
 
+**Note by huangxc: The three operations described [here](https://github.com/happybelly/zotero-factextractor/wiki/Zotero-factExtractor-Installation-and-Functions) will also initiate installation. Please test.**
+
 
 ## Test10 
 **Test Purpose**: Ensure that there are no bugs/errors on the basic functions of Zotero-factextractor. 

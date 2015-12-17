@@ -15,7 +15,7 @@ By Lucas on Dec. 16, 2015
 
 **Test Results**: Successful installation. Zotero able to install the factExtractor.jar, Rule_INPUT and RuleMatcher.json etc. 
 
-Note: Only dragging a PDF file to zotero can initiate installation of the factExtractor.jar and other components. Dragging other files will not initiate the installation.
+Note: Only dragging a PDF file to zotero can initiate installation of the factExtractor.jar and other components. Dragging other files will not initiate the installation. Tested with non-PDF files. 
 
 
 ## Test10 

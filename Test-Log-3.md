@@ -60,7 +60,7 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 
 **Test results**: Facts are extracted normally and sent to the database and server and PDf file is stored in zotero folder. Non-PDF files are not extracted and ignored but stored in zotero folder. No Bugs or crashes found.
 
-#### Test B.3: Right click to extract facts
+#### Test II.B.1.3: Right click to extract facts
 **Test Steps**:
 * Step 1: Turn off the "Turn on Fact extractor" and put PDF files into Zotero browser. 
 
@@ -70,15 +70,15 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 
 **Test Results**: Facts for PDF files are extracted and uploaded to the database and server. The Non-PDF files are not uploaded and ignored. No Bugs or crashes found.
 
-#### Test C.3: Batch files extraction (right click to extract)
+#### Test II.C.1.3: Batch files extraction (right click to extract)
 **Test Steps**:
 * Step 1: Turn off the "Turn on Fact extractor" and put PDF files into Zotero browser. 
 
-* Step 2: Do 3 sets of extraction.
- * Extraction 1: Select multiple PDF files and right click to extract facts.
+* Step 2: Select multiple PDF files and right click to extract facts.
  * Extraction 2: Select multiple PDF files and non-PDF files and right click to extract facts.
  * Extraction 3: 
 
-#### Test D.4: Batch files extraction (drag & drop method)
+#### Test II.D.1.4: Batch files extraction (drag & drop method)
+**Test Steps
 
-#### Test E.4: Save as Snapshot
+#### Test II.E.1.4: Save as Snapshot

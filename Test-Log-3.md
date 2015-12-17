@@ -33,7 +33,7 @@ Note: Only dragging a PDF file to zotero can initiate installation of the factEx
 
 *Step 4: Repeat Step 2 but instead of a PDF file, drag non-PDF files (e.g. .html files, .txt files and etc)
 
-**Test results**:
+**Test results**: Facts are extracted normally and sent to the database and server and PDf file is stored in zotero folder. No Bugs or crashes found. Non-PDF files are not extracted and ignored but stored in zotero folder.
 
 #### Test B.3: Right click to extract facts
 

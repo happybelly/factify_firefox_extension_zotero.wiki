@@ -20,7 +20,7 @@ By Lucas on Oct. 27, 2015
 ## Test2  
 **Test purpose**: Testing Zotero-Fact-Extractor on profile
 
-#### Test A.1: (Testing drag-and-drop fact extraction function)
+#### Test A.1.1: (Testing drag-and-drop fact extraction function)
 
 **Test Steps**:
 * Step 1: Drag a pdf to Zotero-factextractor. For example, test.pdf
@@ -29,7 +29,7 @@ By Lucas on Oct. 27, 2015
 
 **Test results**: PDF is found in zotero-factextractor and the .json file is created in the Output folder.
 
-#### Test B.2: (Test right-click fact extraction function)
+#### Test B.1.1: (Test right-click fact extraction function)
 
 **Test Steps**:
 * Step 1: Delete test.pdf_facts.json from last test. Right click test.pdf in Zotero-factextractor , choose “Extract facts”.
@@ -64,7 +64,7 @@ No PDF file is saved in the storage folder in Zotero folder but appears in the Z
 ## Test3
 **Test Purpose**: Test conflicts between Zotero and Zotero-factextractor.
 
-#### Test E.1
+#### Test A.1.2
 
 **Test Steps**:
 * Step 1: Create a new firefox profile and install Zotero.
@@ -73,7 +73,7 @@ No PDF file is saved in the storage folder in Zotero folder but appears in the Z
 
 **Test Results**: Zotero-factextractor is still functional and working properly.
 
-#### Test F.1
+#### Test B.1.2
 
 **Test Steps**:
 * Step 1: Create a new firefox profile and install Zotero.

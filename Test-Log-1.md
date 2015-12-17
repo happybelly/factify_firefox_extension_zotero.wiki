@@ -20,7 +20,7 @@ By Lucas on Oct. 27, 2015
 ## Test2  
 **Test purpose**: Testing Zotero-Fact-Extractor on profile
 
-#### Test A: (Testing drag-and-drop fact extraction function)
+#### Test A.1: (Testing drag-and-drop fact extraction function)
 
 **Test Steps**:
 * Step 1: Drag a pdf to Zotero-factextractor. For example, test.pdf
@@ -29,7 +29,7 @@ By Lucas on Oct. 27, 2015
 
 **Test results**: PDF is found in zotero-factextractor and the .json file is created in the Output folder.
 
-#### Test B: (Test right-click fact extraction function)
+#### Test B.2: (Test right-click fact extraction function)
 
 **Test Steps**:
 * Step 1: Delete test.pdf_facts.json from last test. Right click test.pdf in Zotero-factextractor , choose “Extract facts”.
@@ -38,7 +38,7 @@ By Lucas on Oct. 27, 2015
 
 **Test results**: Facts were successfully extracted and facts.json file is created in output folder.
 
-#### Test C: (Test right-click batch fact extraction function)
+#### Test C.3: (Test right-click batch fact extraction function)
 
 **Test Steps**:
 * Step 1: Delete test.pdf_facts.json from last test. Drag multiple PDF files into Zotero-factextractor.
@@ -49,7 +49,7 @@ By Lucas on Oct. 27, 2015
 
 **Test results**: All facts.json is created for each PDF.
 
-#### Test D: (Test save-as fact extraction function)
+#### Test D.4: (Test save-as fact extraction function)
 
 **Test Steps**:
 * Step 1: Open a pdf in firefox, then click “save to Zotero as web page (with snapshot)”. 
@@ -64,7 +64,7 @@ No PDF file is saved in the storage folder in Zotero folder but appears in the Z
 ## Test3
 **Test Purpose**: Test conflicts between Zotero and Zotero-factextractor.
 
-#### Test A
+#### Test A.1
 
 **Test Steps**:
 * Step 1: Create a new firefox profile and install Zotero.
@@ -73,7 +73,7 @@ No PDF file is saved in the storage folder in Zotero folder but appears in the Z
 
 **Test Results**: Zotero-factextractor is still functional and working properly.
 
-#### Test B
+#### Test B.1
 
 **Test Steps**:
 * Step 1: Create a new firefox profile and install Zotero.

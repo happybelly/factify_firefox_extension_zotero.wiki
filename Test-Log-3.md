@@ -5,6 +5,8 @@ By Lucas on Dec. 16, 2015
 ## Test I
 **Test Purpose**: Installation of Zotero-factextractor and factExtractor.jar
 
+**by huangxc: please test the case when a user chooses not to install.**
+
 #### Test I.1.1
 **Test Steps**:
 * Step 1: Create a Firefox profile. Enter firefox.exe -p into the Run Command and create a profile folder.

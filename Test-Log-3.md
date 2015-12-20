@@ -50,7 +50,9 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 ## Test II 
 **Test Purpose**: Ensure that there are no bugs/errors on the basic functions of Zotero-factextractor. 
 
-#### Test II.A.1.3: Drag & Drop Method
+#### Test II.A: Drag & Drop Method
+
+##### Test II.A.1.3: Drag & Drop Method - PDF
 **Test Steps**:
 * Step 1: Click "Turn on Fact extractor" to allow drag & drop.
 
@@ -60,7 +62,7 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 
 **Test results**: Facts are extracted normally and sent to the database and server and PDf file is stored in zotero folder. No Bugs or crashes found.
 
-#### Test II.A.2.3: Drag & Drop Method
+##### Test II.A.2.3: Drag & Drop Method - Non-PDF
 **Test Steps**:
 * Step 1: Click "Turn on Fact extractor" to allow drag & drop.
 

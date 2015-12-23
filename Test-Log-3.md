@@ -46,6 +46,16 @@ By Lucas on Dec. 16, 2015
 
 Note: Only a PDF file to zotero can initiate installation of the factExtractor.jar and other components. Dragging other files will not initiate the installation. Tested with non-PDF files. 
 
+#### Test I.4.1
+**Test Steps**:
+* Step 1: Create a Firefox profile. Enter firefox.exe -p into the Run Command and create a profile folder.
+(profile folder can be found in C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles)
+
+* Step 2: Drag **zotero-factextractor_ddb3a57.xpi** to firefox to see if Zotero is successfully installed. If so, then a folder named Zotero (referred to as Zotero data folder) will be created under your profile folder. 
+
+* Step 3: Drag a PDF file to zotero browser. Click "X" to not install the fact extractor.
+
+**Test Results**: No installation occurred of factExtractor.jar, Rule_INPUT and RuleMatcher.json etc. No prompt window when non-PDFs were used for initiating installation.
 
 ## Test II 
 **Test Purpose**: Ensure that there are no bugs/errors on the basic functions of Zotero-factextractor. 

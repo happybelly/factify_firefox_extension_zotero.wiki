@@ -171,3 +171,85 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 * Step 3: Check if the user has uploaded a fact file to the database and server. 
 
 **Test Results**: No facts extracted nor sent to the database/server.
+
+##### Test III.C.3.4: Batch File extraction - PDFs + Non-PDFs
+**Test Steps**:
+* Step 1: Turn off the "Turn on Fact extractor" and put Non-PDF files into Zotero browser. 
+
+* Step 2: Select multiple Non-PDF files and right click to extract facts.
+
+* Step 3: Check if the user has uploaded a fact file to the database and server. 
+
+**Test Results**: Facts for PDF files are extracted and uploaded to the database and server. The Non-PDF files are not uploaded and ignored. No bugs or crashes found.
+
+**Notes**: If the user closes the browser when the facts are still being extracted and sending, the facts wont be sent.
+
+**User experience: Can put up a warning prompt to tell the users not to close when facts are being extracted.**
+
+#### Test III.D: Batch File extraction (Drag & Drop)
+
+##### Test III.D.1.4: Batch File extraction - PDFs
+**Test Steps**:
+* Step 1: Turn on the "Turn on Fact extractor". 
+
+* Step 2: Drag multiple PDF files and place them into the Zotero browser.
+
+* Step 3: Check if the user has uploaded a fact file to the database and server. 
+
+**Test Results**: Facts for PDF files are extracted and uploaded to the database and server. No bugs or crashes found.
+
+##### Test III.D.2.4: Batch File extraction - Non-PDFs
+**Test Steps**:
+* Step 1: Turn on the "Turn on Fact extractor". 
+
+* Step 2: Drag multiple non-PDF files and place them into the Zotero browser.
+
+* Step 3: Check if the user has uploaded fact files to the database and server. 
+
+**Test Results**: Non-PDF files are ignored and no extraction of facts occurred. No bugs or crashes found.
+
+##### Test III.D.3.4: Batch File extraction - PDFs + Non-PDFs
+**Test Steps**:
+* Step 1: Turn on the "Turn on Fact extractor". 
+
+* Step 2: Drag multiple PDF files, non-PDF files and place them into the Zotero browser.
+
+* Step 3: Check if the user has uploaded fact files to the database and server. 
+
+**Test Results**: Facts for PDF files are extracted and uploaded to the database and server. Non-PDF files are ignored and no extraction of facts occurred. No bugs or crashes found.
+
+##### Test III.D.4.4: Extreme case (Concurrent Extraction)
+**Test Steps**:
+* Step 1: Delete the factExtractor.jar in the zotero folder. 
+
+* Step 2: Open the menu and open Options. 
+
+* Step 3: Open Advanced section. Click Network and clear Cached Web Content. Restart Broswer
+
+* Step 4: Drag & Drop the batch of files.
+
+* Step 5: Check if the user has uploaded fact files to the database and server. 
+
+**Test Results**: Facts for PDF files are extracted and uploaded to the database and server. Non-PDF files are ignored and no extraction of facts occurred. No bugs or crashes found.
+
+#### Test III.E: Save as Snapshot
+
+##### Test III.E.1.4: Save as Snapshot - PDF
+**Test Steps**:
+* Step 1: Drag a PDF file to web browser (PDF viewer in webpage).
+
+* Step 2: Select "Save to Zotero as webpage" and right click the saved PDF file on Zotero browser.
+
+* Step 3: Check  if the user has uploaded fact file to the database and server.
+
+**Test Results**: Facts for PDF files are extracted and uploaded to the database and server. No bugs or crashes found.
+
+##### Test III.E.2.4: Save as Snapshot - Non-PDF
+**Test Steps**:
+* Step 1: Drag a non-PDF file (e.g .html file, .txt file and etc) to web browser (PDF viewer in webpage).
+
+* Step 2: Select "Save to Zotero as webpage" and right click the saved non-PDF file on Zotero browser.
+
+* Step 3: Check  if the user has uploaded fact file to the database and server.
+
+**Test Results**: Non-PDF files are ignored and no extraction of facts occurred. No bugs or crashes found.

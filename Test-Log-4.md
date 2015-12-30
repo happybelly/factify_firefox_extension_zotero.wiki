@@ -69,8 +69,18 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 
 **Test Results**: No installation occurred of factExtractor.jar, Rule_INPUT and RuleMatcher.json etc. No prompt window when non-PDFs were used for initiating installation.
 
+#### Test II.5.2 - Extreme Case (Without Internet)
+**Test Step**
+* Step 1: Turn off the internet or disconnect the internet.
+
+* Step 2: Drag & Drop a PDF file to initiate an installation of factExtractor.jar, Rule_INPUT and RuleMatcher.json etc.
+
+* Step 3: Open Zotero folder and check if factExtractor.jar, Rule_INPUT and RuleMatcher.json are downloaded.
+
+**Test Results**: No factExtractor.jar, Rule_INPUT and RuleMatcher.json are installed. All operation requires internet.
+
 ## Test III (User: Anonymous)
-**Test Purpose**: Test Zotero-factextractor with **Mozilla Firefox Version 41.0 with internet on.**
+**Test Purpose**: Test Zotero-factextractor with **Mozilla Firefox Version 41.0.**
 
 #### Test III.A: Drag & Drop Method
 

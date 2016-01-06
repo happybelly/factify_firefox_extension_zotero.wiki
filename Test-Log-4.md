@@ -3,7 +3,7 @@
 By Lucas on Dec. 18, 2015
 
 ## Test I
-**Test purpose**: Installation of Mozilla Firefox Version 41.0
+**Test purpose**: Installation of Mozilla Firefox Version 41.0 to prevent automatic updates.
 
 **Test Steps**:
 * Step 1: Download the Mozilla Firefox Version 41.0.exe.
@@ -120,7 +120,19 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 
 * Step 5: Check if the user has uploaded 2 fact files to the database and server.
 
-**Test results**: Both fact files are uploaded to the database and server. No crashes/bugs after this case. 
+**Test results**: Both fact files are uploaded to the database and server. No crashes/bugs after this case.
+
+##### Test III.A.4.4: Extreme Case (Without Internet)
+**Test Steps**: 
+* Step 1: Turn off the internet or disconnect the internet.
+
+* Step 2: Drag & Drop a PDF file to initiate facts extraction. 
+
+* Step 3: Check if the user has uploaded a fact file to the database and server. 
+
+**Test Results**: The process of fact extraction requires internet.
+
+**User Experience: When internet is disconnected, possible to prompt a window stating that internet has been disconnected and will not be able to extract any facts.**
 
 #### Test III.B: Right to extract facts
 
@@ -144,7 +156,7 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 
 **Test Results**: No facts extracted and sent to database/server. 
 
-##### Test III.B.3.4: Extreme case (Concurrent Extraction)
+##### Test III.B.3.4: Extreme Case (Concurrent Extraction)
 **Test Steps**:
 * Step 1: Delete the factExtractor.jar in the zotero folder. 
 
@@ -159,6 +171,16 @@ Note: Only a PDF file to zotero can initiate installation of the factExtractor.j
 * Step 6: Check if the user has uploaded fact files to the database and server. 
 
 **Test Results**: Facts for PDF files are extracted and uploaded to the database and server. No bugs or crashes after this extraction. 
+
+##### Test III.B.4.4: Extreme Case (Without Internet)
+**Test Steps**:
+* Step 1: Turn off the internet or disconnect the internet.
+
+* Step 2: Drag & Drop a PDF file to initiate facts extraction. 
+
+* Step 3: Check if the user has uploaded a fact file to the database and server. 
+
+**Test Results**: The process of fact extraction requires internet.
 
 #### Test III.C: Batch file extraction (Right click to extract)
 

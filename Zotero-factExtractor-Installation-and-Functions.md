@@ -4,7 +4,7 @@ Download Zotero-factExtractor (a firefox extension) from ``http://factpub.org/pu
 
 ### Zotero-factExtractor Functions ###
 
-Overall, zotero-factExtractor would extract facts from your local PDFs stored in Zotero, and send those facts to factpub.org (where raw facts are stored in ``http://52.5.78.150/public/facts_zotero/``). You will have the option to turn the extractor off anytime you want.
+Overall, zotero-factExtractor would extract facts from your local PDFs stored in Zotero, and send those facts to factpub.org (where raw facts are stored in ``http://factpub.org/public/facts_zotero/``). You will have the option to turn the extractor off anytime you want.
 
 Operations that would invoke fact extractor are the follows:
 

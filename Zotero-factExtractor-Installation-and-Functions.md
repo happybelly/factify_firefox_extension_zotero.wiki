@@ -1,6 +1,6 @@
 ### Zotero-factExtractor Installation ###
 
-Download Zotero-factExtractor (a firefox extension) from ``http://52.5.78.150/public/fact_extractor/zotero-factextractor.xpi`` and drag it to your Firefox browser. The installation would start automatically. With successful installation, you will see a "Z" icon in your browser toolbar.
+Download Zotero-factExtractor (a firefox extension) from ``http://factpub.org/public/fact_extractor/zotero-factextractor.xpi`` and drag it to your Firefox browser. The installation would start automatically. With successful installation, you will see a "Z" icon in your browser toolbar.
 
 ### Zotero-factExtractor Functions ###
 

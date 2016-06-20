@@ -1,6 +1,18 @@
 * what triggers downloading fact_extractor.jar?
 
-Currently, 
+Currently, right-click fact extractor triggers the download. But drag a pdf or save as snapshot won't trigger the download.
+
+* Cosmetics for downloading fact_extractor.jar
+
+Currently, once the downloading process is triggered, it downloads in the background. The user doesn't know when the downloading finishes. A downloading process bar would be great. Another question is during the downloading, the user may trigger another downloading process. The later Jar may over-write the previous one while the previous one is running. How to prevent this?
+
+* Dependence on NginX.
+
+Currently, NginX is on IP address but not factpub.org and Zotero-factextractor uses NginX. If we change the server from one IP to another IP, factput.org will be ok, but Zotero-factextractor will be down. As said, every time we change the server IP we need to modify the source code of Zotero-factextractor to send XMLHttpRequest to the new IP.
+
+* Zotero ID vs factpub ID?
+
+
 
 ======== done below
 

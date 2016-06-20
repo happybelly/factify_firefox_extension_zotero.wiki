@@ -1,6 +1,6 @@
-* what triggers downloading fact_extractor.jar?
+* What triggers downloading fact_extractor.jar?
 
-Currently, right-click fact extractor triggers the download. But drag a pdf or save as snapshot won't trigger the download.
+Currently, right-click fact extractor triggers the downloading process. But dragging a pdf or "save as snapshot" won't trigger the download.
 
 * Cosmetics for downloading fact_extractor.jar
 
@@ -12,6 +12,13 @@ Currently, NginX is on IP address but not factpub.org and Zotero-factextractor u
 
 * Zotero ID vs factpub ID?
 
+* Can a user know what facts are extracted? where is the right place to store facts, zotero data folder or temp? How about duplicate facts? 
+
+* Detecting Java version? Detecting updates?
+
+* Firefox signature
+
+After Firefox 42(?), all firefox add-ons need to be signed, otherwise a user can't install the add-on. A workaround is to ask users to change firefox setting: about:config => set xpinstall.signatures.required to false. 
 
 
 ======== done below

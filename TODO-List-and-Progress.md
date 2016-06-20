@@ -1,6 +1,3 @@
-* What triggers downloading fact_extractor.jar?
-
-Currently, right-click fact extractor triggers the downloading process. But dragging a pdf or "save as snapshot" won't trigger the download.
 
 * Cosmetics for downloading fact_extractor.jar
 

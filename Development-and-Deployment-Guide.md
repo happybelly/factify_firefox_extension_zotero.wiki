@@ -34,3 +34,9 @@ The server side is written in GO, to listen on port 3333 to receive facts files 
 2. build: ``go build``
 
 3. run the application
+
+### Debug
+
+The recommended way to debug is to use Zotero's debug log, see Advanced->General->Debug Output Logging->Enable.
+
+To write to the debug file, use Zotero.debug("my message"); in your code.

@@ -17,6 +17,10 @@ Currently, NginX is on IP address but not factpub.org and Zotero-factextractor u
 
 After Firefox 42(?), all firefox add-ons need to be signed, otherwise a user can't install the add-on. A workaround is to ask users to change firefox setting: about:config => set xpinstall.signatures.required to false. 
 
+* Logging on the server
+
+The server (GO application) used to use database to record the uploading info. Now that the database functions were removed, we need to write to logs about who uploads what facts, which create which pages.
+
 
 ======== done below
 
